@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Feature\TenantIsolationTest" file="C:\xampp\htdocs\hotel\tests\Feature\TenantIsolationTest.php" tests="3" assertions="3" errors="1" failures="1" skipped="0" time="0.517640">
+    <testcase name="test_user_cannot_access_another_hotels_dashboard" file="C:\xampp\htdocs\hotel\tests\Feature\TenantIsolationTest.php" line="16" class="Tests\Feature\TenantIsolationTest" classname="Tests.Feature.TenantIsolationTest" assertions="0" time="0.441540">
+      <error type="Illuminate\Database\QueryException">Tests\Feature\TenantIsolationTest::test_user_cannot_access_another_hotels_dashboard&#13;
+Illuminate\Database\QueryException: SQLSTATE[HY000]: General error: 1 table users has no column named role (Connection: sqlite, Database: :memory:, SQL: insert into "users" ("name", "email", "email_verified_at", "password", "remember_token", "hotel_id", "role", "updated_at", "created_at") values (Maximilian Corwin MD, dylan.mckenzie@example.net, 2026-05-02 12:16:15, $2y$04$ak9XlVmffFv4ajSUY1LODuZ3lqhJkqTHP/9uJeVWIxkvsrS1b1Bwq, 99FzGP4DJv, 1, Hotel Admin, 2026-05-02 12:16:15, 2026-05-02 12:16:15))
+&#13;
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Connection.php:794
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Connection.php:573
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Connection.php:537
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Query\Processors\Processor.php:32
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Query\Builder.php:4170
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php:2237
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php:1436
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php:1401
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php:1240
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:370
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Collections\Traits\EnumeratesValues.php:275
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:365
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:321
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Factories\Factory.php:315
+C:\xampp\htdocs\hotel\tests\Feature\TenantIsolationTest.php:22</error>
+    </testcase>
+    <testcase name="test_branch_scope_isolates_rooms" file="C:\xampp\htdocs\hotel\tests\Feature\TenantIsolationTest.php" line="37" class="Tests\Feature\TenantIsolationTest" classname="Tests.Feature.TenantIsolationTest" assertions="2" time="0.027056"/>
+    <testcase name="test_guest_cannot_book_room_from_another_branch" file="C:\xampp\htdocs\hotel\tests\Feature\TenantIsolationTest.php" line="54" class="Tests\Feature\TenantIsolationTest" classname="Tests.Feature.TenantIsolationTest" assertions="1" time="0.049044">
+      <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\TenantIsolationTest::test_guest_cannot_book_room_from_another_branch&#13;
+Expected response status code [403] but received 302.
+Failed asserting that 302 is identical to 403.
+&#13;
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\hotel\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:175
+C:\xampp\htdocs\hotel\tests\Feature\TenantIsolationTest.php:83</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

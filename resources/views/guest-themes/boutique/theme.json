@@ -1,0 +1,11 @@
+{
+    "name": "Boutique Urban",
+    "description": "Bold and modern for city boutique hotels. Asymmetric grids, strong typography.",
+    "default_color": "#1A1A2E",
+    "preview_image": "preview.jpg",
+    "font_heading": "Space Grotesk",
+    "font_body": "Inter",
+    "pages": ["home", "rooms", "room-details", "checkout", "about", "contact"],
+    "supports_rtl": true,
+    "version": "1.0.0"
+}

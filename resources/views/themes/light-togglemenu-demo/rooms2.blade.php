@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Rixos - Luxury Hotel Template</title>
+    <link rel="shortcut icon" href="img/favicon.png" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Urbanist:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="/themes/light-togglemenu-demo/css/plugins.css" />
+    <link rel="stylesheet" href="/themes/light-togglemenu-demo/css/style.css" />
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="centered">
+            <div class="cont">
+                <div class="loader-circle"></div>
+                <div class="loader-line-mask">
+                    <div class="loader-line"></div>
+                </div> <img src="/themes/light-togglemenu-demo/img/preloader.png" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- Progress scroll totop -->
+    <div class="progress-wrap cursor-pointer">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <!-- Menu -->
+    <div class="rixos-wrap">
+        <div class="rixos-wrap-inner">
+            <nav class="rixos-menu">
+                <ul>
+                    <li class='rixos-menu-sub'><a href='#'>Home <i class="ti-angle-down"></i></a>
+                        <ul>
+                            <li><a href="index.html">Home Image</a></li>
+                            <li><a href="index2.html">Home Slider</a></li>
+                            <li><a href="index3.html">Home Video</a></li>
+                            <li><a href="index4.html">Home Slideshow</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li class='rixos-menu-sub'><a class="active" href='#'>Rooms <i class="ti-angle-down"></i></a>
+                        <ul>
+                            <li><a href='rooms1.html'>Rooms 01</a></li>
+                            <li class="active"><a href='rooms2.html'>Rooms 02</a></li>
+                            <li><a href='room-details1.html'>Room Details 01</a></li>
+                            <li><a href='room-details2.html'>Room Details 02</a></li>
+                            <li><a href='room-details3.html'>Room Details 03</a></li>
+                            <li><a href='room-details4.html'>Room Details 04</a></li>
+                        </ul>
+                    </li>
+                    <li class='rixos-menu-sub'><a href='#'>Services <i class="ti-angle-down"></i></a>
+                        <ul>
+                            <li><a href="facilities.html">Facilities</a></li>
+                            <li><a href="amenities.html">Amenities</a></li>
+                            <li><a href="offers.html">Offers</a></li>
+                        </ul>
+                    </li>
+                    <li class="rixos-menu-sub"><a href='#'>Pages <i class="ti-angle-down"></i></a>
+                        <ul>
+                            <li><a href='restaurant.html'>Restaurant</a></li>
+                            <li><a href='spa.html'>Spa & Wellness</a></li>
+                            <li><a href='pricing.html'>Pricing</a></li>
+                            <li><a href='team.html'>Team</a></li>
+                            <li><a href='team-single.html'>Team Single</a></li>
+                            <li><a href='faq.html'>FAQs</a></li>
+                            <li><a href='gallery-image.html'>Image Gallery</a></li>
+                            <li><a href='gallery-video.html'>Video Gallery</a></li>
+                            <li><a href='404.html'>404 Page</a></li>
+                        </ul>
+                    </li>
+                    <li class='rixos-menu-sub'><a href='#'>Blog <i class="ti-angle-down"></i></a>
+                        <ul>
+                            <li><a href="blog1.html">Blog 01</a></li>
+                            <li><a href="blog2.html">Blog 02</a></li>
+                            <li><a href="post.html">Post Single</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="rixos-menu-footer">
+                <div class="phone"><a href="tel:+12345678910"><i class="fa-light fa-phone"></i>+1 234 567 8910</a></div>
+            </div>
+        </div>
+    </div>
+    <!-- Logo & Menu Burger -->
+    <div class="rixos-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Menu Burger -->
+                <div class="col-3 col-md-1 text-right rixos-wrap-burger-wrap"> 
+                    <a href="#" class="rixos-nav-toggle rixos-js-rixos-nav-toggle"><i></i></a> 
+                </div>
+                <!-- Logo -->
+                <div class="col-6 col-md-10 text-center rixos-logo-wrap">
+                    <a href="index.html" class="rixos-logo"><img src="/themes/light-togglemenu-demo/img/logo-light.png" alt=""></a>
+                    <!-- <a href="index.html" class="rixos-logo">Rixos</a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header Banner -->
+    <section class="banner-header bg-img bg-fixed" data-overlay-dark="5" data-background="img/rooms/02.jpg">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <div class="subtitle">Rixos Luxury Hotel</div>
+                    <div class="title">Rooms <span>&</span> Suites</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Rooms 2 -->
+    <section class="rooms2 section-padding">
+        <div class="container">
+            <div class="row g-0 justify-content-center align-items-center bg-lightbrown br-0550 mb-90">
+                <div class="col-lg-7 col-md-12">
+                    <div class="owl-carousel owl-theme">
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/a.jpg" class="img-fluid br-5005" alt=""> </div>
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/b.jpg" class="img-fluid br-5005" alt=""> </div>
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/c.jpg" class="img-fluid br-5005" alt=""> </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-12">
+                    <div class="item">
+                        <h3 class="title">Junior Suite</h3>
+                        <p>Spacious, bright guestrooms with tasteful furnishing, wooden floor and panoramic windows from the ceiling to the floor.</p>
+                        <div class="row room-features">
+                            <div class="col-lg-6 col-md-12">
+                                <ul>
+                                    <li><i class="fa-thin fa-user"></i> 1-2 Persons</li>
+                                    <li><i class="fa-thin fa-expand"></i> 200 sqft room</li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-6 col-md-12">
+                                <ul>
+                                    <li><i class="fa-thin fa-bed-front"></i> Twin Bed</li>
+                                    <li><i class="fa-thin fa-mug-saucer"></i> Breakfast</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="line-dec"></div>
+                        <div class="book">
+                            <div>
+                                <div class="price">$150 <span>/ night</span></div>
+                            </div>
+                            <div><a href="page-details" class="button-3">Book now</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-0 justify-content-center align-items-center bg-lightbrown br-5005 mb-90">
+                <div class="col-lg-5 col-md-12">
+                    <div class="item">
+                        <h3 class="title">Family Room</h3>
+                        <p>Spacious, bright guestrooms with tasteful furnishing, wooden floor and panoramic windows from the ceiling to the floor.</p>
+                        <div class="row room-features">
+                            <div class="col-lg-6 col-md-12">
+                                <ul>
+                                    <li><i class="fa-thin fa-user"></i> 2-3 Persons</li>
+                                    <li><i class="fa-thin fa-expand"></i> 240 sqft room</li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-6 col-md-12">
+                                <ul>
+                                    <li><i class="fa-thin fa-bed-front"></i> Twin Bed</li>
+                                    <li><i class="fa-thin fa-wifi"></i> Free Wifi</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="line-dec"></div>
+                        <div class="book">
+                            <div>
+                                <div class="price">$200 <span>/ night</span></div>
+                            </div>
+                            <div><a href="page-details" class="button-3">Book now</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 col-md-12">
+                    <div class="owl-carousel owl-theme">
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/d.jpg" class="img-fluid br-0550" alt=""> </div>
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/e.jpg" class="img-fluid br-0550" alt=""> </div>
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/f.jpg" class="img-fluid br-0550" alt=""> </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-0 justify-content-center align-items-center bg-lightbrown br-0550 mb-90">
+                <div class="col-lg-7 col-md-12">
+                    <div class="owl-carousel owl-theme">
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/b.jpg" class="img-fluid br-5005" alt=""> </div>
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/e.jpg" class="img-fluid br-5005" alt=""> </div>
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/f.jpg" class="img-fluid br-5005" alt=""> </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-12">
+                    <div class="item">
+                        <h3 class="title">Double Room</h3>
+                        <p>Spacious, bright guestrooms with tasteful furnishing, wooden floor and panoramic windows from the ceiling to the floor.</p>
+                        <div class="row room-features">
+                            <div class="col-lg-6 col-md-12">
+                                <ul>
+                                    <li><i class="fa-thin fa-user"></i> 2-3 Persons</li>
+                                    <li><i class="fa-thin fa-expand"></i> 280 sqft room</li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-6 col-md-12">
+                                <ul>
+                                    <li><i class="fa-thin fa-bed-front"></i> Twin Bed</li>
+                                    <li><i class="fa-thin fa-mug-saucer"></i> Breakfast</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="line-dec"></div>
+                        <div class="book">
+                            <div>
+                                <div class="price">$250 <span>/ night</span></div>
+                            </div>
+                            <div><a href="page-details" class="button-3">Book now</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-0 justify-content-center align-items-center bg-lightbrown br-5005">
+                <div class="col-lg-5 col-md-12">
+                    <div class="item">
+                        <h3 class="title">Deluxe Room</h3>
+                        <p>Spacious, bright guestrooms with tasteful furnishing, wooden floor and panoramic windows from the ceiling to the floor.</p>
+                        <div class="row room-features">
+                            <div class="col-lg-6 col-md-12">
+                                <ul>
+                                    <li><i class="fa-thin fa-user"></i> 4-5 Persons</li>
+                                    <li><i class="fa-thin fa-expand"></i> 300 sqft room</li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-6 col-md-12">
+                                <ul>
+                                    <li><i class="fa-thin fa-bed-front"></i> Twin Bed</li>
+                                    <li><i class="fa-thin fa-wifi"></i> Free Wifi</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="line-dec"></div>
+                        <div class="book">
+                            <div>
+                                <div class="price">$300 <span>/ night</span></div>
+                            </div>
+                            <div><a href="page-details" class="button-3">Book now</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 col-md-12">
+                    <div class="owl-carousel owl-theme">
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/e.jpg" class="img-fluid br-0550" alt=""> </div>
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/f.jpg" class="img-fluid br-0550" alt=""> </div>
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/rooms/c.jpg" class="img-fluid br-0550" alt=""> </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Video -->
+    <section class="video-wrapper section-padding bg-img" data-overlay-dark="4" data-background="img/banner/01.jpg">
+        <div class="container">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-md-12 text-center rotatex">
+                    <a href="https://youtu.be/hG7Ok0HvDcU" data-lity="video" class="rotate-box vid">
+                        <div class="rotate-circle rotate-text">
+                            <svg class="textcircle" viewBox="0 0 500 500">
+                                <defs>
+                                    <path id="textcircle" d="M250,400 a150,150 0 0,1 0,-300a150,150 0 0,1 0,300Z"> </path>
+                                </defs>
+                                <text>
+                                    <textPath xlink:href="#textcircle" textLength="900"> rixos luxury resort hotel </textPath>
+                                </text>
+                            </svg>
+                        </div> <span class="icon"> <i class="fas fa-play"></i> </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- video text -->
+        <div class="video-text">videos</div>
+    </section>
+    <!-- Offers 1 -->
+    <section class="offers1 section-padding bg-lightbrown">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-12 text-center mb-20">
+                    <div class="section-subtitle">Comfort & Relax</div>
+                    <div class="section-title">Exclusive Offers</div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="item">
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/offers/01.jpg" alt=""> </div>
+                        <div class="con">
+                            <div class="title">Stay</div>
+                            <div class="arrow"> <a href="#"><span class="fa-light fa-arrow-right"></span></a> </div>
+                        </div>
+                        <div class="price">30% off</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="item">
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/offers/02.jpg" alt=""> </div>
+                        <div class="con">
+                            <div class="title">Dine</div>
+                            <div class="arrow"> <a href="#"><span class="fa-light fa-arrow-right"></span></a> </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="item">
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/offers/03.jpg" alt=""> </div>
+                        <div class="con">
+                            <div class="title">Relax</div>
+                            <div class="arrow"> <a href="#"><span class="fa-light fa-arrow-right"></span></a> </div>
+                        </div>
+                        <div class="price">20% off</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="item">
+                        <div class="img"> <img src="/themes/light-togglemenu-demo/img/offers/04.jpg" alt=""> </div>
+                        <div class="con">
+                            <div class="title">Weddings</div>
+                            <div class="arrow"> <a href="#"><span class="fa-light fa-arrow-right"></span></a> </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FAQs -->
+    <section class="faqs section-padding">
+        <div class="container">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-lg-5 col-md-12 mb-30">
+                    <div class="section-subtitle">Popular Questions</div>
+                    <div class="section-title">Frequently Asked Questions</div>
+                    <p class="mb-25">The experience elementum sesue in the aucantion alesun in sapien fermen miss caleustion in the sapien.</p> <a href="#" class="button-3">All Questions</a>
+                </div>
+                <div class="col-lg-6 offset-lg-1 col-md-12">
+                    <ul class="accordion-box clearfix">
+                        <li class="accordion block">
+                            <div class="acc-btn">Do you have any discount code?</div>
+                            <div class="acc-content">
+                                <div class="content">
+                                    <p>Lorem ipsum is simply dummy text of the printing and typesetting industry sapien fermen drana inthe miss molestie non tempor fermen the varius vestibulum drana.</p>
+                                </div>
+                            </div>
+                        </li> 
+                        <li class="accordion block">
+                            <div class="acc-btn">How can I get in touch with my hotel?</div>
+                            <div class="acc-content">
+                                <div class="content">
+                                    <p>Lorem ipsum is simply dummy text of the printing and typesetting industry sapien fermen drana inthe miss molestie non tempor fermen the varius vestibulum drana.</p>
+                                </div>
+                            </div>
+                        </li> 
+                        <li class="accordion block">
+                            <div class="acc-btn">Can I cancel my reservation?</div>
+                            <div class="acc-content">
+                                <div class="content">
+                                    <p>Lorem ipsum is simply dummy text of the printing and typesetting industry sapien fermen drana inthe miss molestie non tempor fermen the varius vestibulum drana.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="accordion block">
+                            <div class="acc-btn">Do you have hotels with a spa?</div>
+                            <div class="acc-content">
+                                <div class="content">
+                                    <p>Lorem ipsum is simply dummy text of the printing and typesetting industry sapien fermen drana inthe miss molestie non tempor fermen the varius vestibulum drana.</p>
+                                </div>
+                            </div>
+                        </li> 
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Booking Search -->
+    <section class="section-padding bg-img bg-fixed" data-overlay-dark="5" data-background="img/rooms/01.jpg">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-12 text-center mb-20">
+                    <div class="section-subtitle">Hotel Experience</div>
+                    <div class="section-title white">Booking Form</div>
+                </div>
+            </div>
+            <div class="booking-inner clearfix">
+                <form action="#" class="form1 clearfix">
+                    <div class="col1 c1">
+                        <div class="input1_wrapper border-l border-b border-t border-r">
+                            <label>Check in</label>
+                            <div class="input1_inner">
+                                <input type="text" class="form-control input datepicker" placeholder="Check in">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col1 c2">
+                        <div class="input1_wrapper border-l border-b border-t border-r">
+                            <label>Check out</label>
+                            <div class="input1_inner">
+                                <input type="text" class="form-control input datepicker" placeholder="Check out">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col2 c3">
+                        <div class="select1_wrapper border-l border-b border-t border-r">
+                            <label>Adults</label>
+                            <div class="select1_inner">
+                                <select class="select2 select" style="width: 100%">
+                                    <option value="1">1 Adult</option>
+                                    <option value="2">2 Adults</option>
+                                    <option value="3">3 Adults</option>
+                                    <option value="4">4 Adults</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col2 c4">
+                        <div class="select1_wrapper border-l border-b border-t border-r">
+                            <label>Children</label>
+                            <div class="select1_inner">
+                                <select class="select2 select" style="width: 100%">
+                                    <option value="1">Children</option>
+                                    <option value="1">1 Child</option>
+                                    <option value="2">2 Children</option>
+                                    <option value="3">3 Children</option>
+                                    <option value="4">4 Children</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col2 c5">
+                        <div class="select1_wrapper border-l border-b border-t border-r">
+                            <label>Rooms</label>
+                            <div class="select1_inner">
+                                <select class="select2 select" style="width: 100%">
+                                    <option value="1">1 Room</option>
+                                    <option value="2">2 Rooms</option>
+                                    <option value="3">3 Rooms</option>
+                                    <option value="4">4 Rooms</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col3 c6">
+                        <button type="submit" class="btn-form1-submit">Check Now</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- top -->
+        <div class="top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-30">
+                        <div class="item">
+                            <div class="logo"><img src="/themes/light-togglemenu-demo/img/logo.png" alt=""></div>
+                            <p>Lorem ipsum is simply dummy text of the printe and type setting industry in the fermen.</p>
+                            <div class="social-icons">
+                                <ul class="list-inline">
+                                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 offset-md-1 mb-30">
+                        <div class="item">
+                            <h3>Contact us</h3>
+                            <p>0665 Broadway st.
+                                <br>10234 NY, USA
+                            </p>
+                            <div class="phone"><a href="tel:+410315520900">+1 123 567 8910</a></div>
+                            <div class="mail"><a href="mailto:hi@rixoshotel.com">hi@rixoshotel.com</a></div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-30">
+                        <div class="item">
+                            <h3>Subscribe</h3>
+                            <p>Want to be notified about our services. Just sign up and we'll send you a notification by email.</p>
+                            <div class="newsletter">
+                                <form action="#">
+                                    <input type="email" placeholder="Email Address" required>
+                                    <button type="submit"><i class="fa-light fa-arrow-right"></i></button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- bottom -->
+        <div class="bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 col-md-12">
+                        <div class="links">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="services.html">Services</a></li>
+                                <li><a href="portfolio.html">Portfolio</a></li>
+                                <li><a href="blog1.html">Blog</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12 text-end">
+                        <p>Copyright 2024 by <a href="#">DuruThemes</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- jQuery -->
+    <script src="/themes/light-togglemenu-demo/js/jquery-3.7.1.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/jquery-migrate-3.4.1.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/modernizr-2.6.2.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/imagesloaded.pkgd.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/jquery.isotope.v3.0.2.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/popper.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/bootstrap.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/scrollIt.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/jquery.waypoints.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/owl.carousel.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/jquery.stellar.min.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/jquery.magnific-popup.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/YouTubePopUp.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/select2.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/datepicker.js"></script>
+    <script src="/themes/light-togglemenu-demo/js/custom.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'guest_portal'          => 'Guest Portal',
+    'welcome'               => 'Welcome',
+    'your_booking'          => 'Your Booking',
+    'room_number'           => 'Room',
+    'check_in'              => 'Check-In',
+    'check_out'             => 'Check-Out',
+    'request_service'       => 'Request a Service',
+    'service_type'          => 'Service Type',
+    'service_notes'         => 'Notes',
+    'submit_request'        => 'Submit Request',
+    'request_sent'          => 'Your request has been sent.',
+    'checkout'              => 'Checkout',
+    'confirm_checkout'      => 'Confirm Checkout',
+    'chat'                  => 'Chat with Us',
+    'type_message'          => 'Type a message...',
+    'send'                  => 'Send',
+    'no_messages'           => 'No messages yet. Say hello!',
+    'housekeeping'          => 'Housekeeping',
+    'room_service'          => 'Room Service',
+    'maintenance'           => 'Maintenance',
+    'concierge'             => 'Concierge',
+    'spa'                   => 'Spa & Wellness',
+    'transport'             => 'Transport',
+    'wake_up_call'          => 'Wake-up Call',
+];

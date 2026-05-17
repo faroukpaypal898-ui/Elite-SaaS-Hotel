@@ -1,0 +1,11 @@
+{
+    "name": "Heritage Classic",
+    "description": "Traditional and opulent for historic hotels and palaces. Arabic geometric patterns.",
+    "default_color": "#6B4E37",
+    "preview_image": "preview.jpg",
+    "font_heading": "Cormorant Garamond",
+    "font_body": "Lora",
+    "pages": ["home", "rooms", "room-details", "checkout", "about", "contact"],
+    "supports_rtl": true,
+    "version": "1.0.0"
+}

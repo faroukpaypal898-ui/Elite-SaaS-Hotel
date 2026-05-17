@@ -1,0 +1,65 @@
+<?php
+
+namespace App\Notifications;
+
+use Illuminate\Bus\Queueable;
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Illuminate\Notifications\Messages\MailMessage;
+use Illuminate\Notifications\Notification;
+use App\Models\Booking;
+
+class PaymentReceivedNotification extends Notification implements ShouldQueue
+{
+    use Queueable;
+
+    public $booking;
+
+    /**
+     * Create a new notification instance.
+     */
+    public function __construct(Booking $booking)
+    {
+        $this->booking = $booking;
+    }
+
+    /**
+     * Get the notification's delivery channels.
+     *
+     * @return array<int, string>
+     */
+    public function via(object $notifiable): array
+    {
+        return ['database', 'mail'];
+    }
+
+    /**
+     * Get the mail representation of the notification.
+     */
+    public function toMail(object $notifiable): MailMessage
+    {
+        return (new MailMessage)
+                    ->subject('Payment Received: ' . $this->booking->booking_number)
+                    ->greeting('Hello Admin,')
+                    ->line('A payment was successfully received for booking #' . $this->booking->booking_number)
+                    ->line('Amount Received: $' . number_format($this->booking->total_amount, 2))
+                    ->action('View Booking', url('/admin/bookings'))
+                    ->line('The booking status is now updated to reflect the payment.');
+    }
+
+    /**
+     * Get the array representation of the notification.
+     *
+     * @return array<string, mixed>
+     */
+    public function toArray(object $notifiable): array
+    {
+        return [
+            'type' => 'payment_received',
+            'title' => 'Payment Received',
+            'message' => 'Payment of $' . number_format($this->booking->total_amount, 2) . ' for booking ' . $this->booking->booking_number . ' was received.',
+            'booking_id' => $this->booking->id,
+            'amount' => $this->booking->total_amount,
+            'url' => route('admin.bookings.index')
+        ];
+    }
+}

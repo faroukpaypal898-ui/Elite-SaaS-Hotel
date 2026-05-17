@@ -1,0 +1,32 @@
+<?php
+
+return [
+    'upsell_options'        => 'خيارات البيع الإضافي',
+    'active_upsells'        => 'خدمات البيع الإضافي النشطة',
+    'upsells_desc'          => 'إدارة الخدمات الإضافية والترقيات الفاخرة المقدمة أثناء عملية الحجز.',
+    'search_services'       => 'البحث عن خدمات...',
+    'add_service'           => 'إضافة خدمة',
+    'service_name'          => 'اسم الخدمة',
+    'category'              => 'الفئة',
+    'price'                 => 'السعر',
+    'delete_confirm'        => 'هل أنت متأكد من حذف هذه الخدمة؟',
+    'no_upsells'            => 'لا توجد خدمات بيع إضافي حالياً. ابدأ بإضافتها لزيادة الإيرادات!',
+    'create_upsell'         => 'إنشاء خدمة بيع إضافي',
+    'edit_upsell'           => 'تعديل خدمة البيع الإضافي',
+    'service_details'       => 'تفاصيل الخدمة',
+    'service_icon'          => 'أيقونة الخدمة',
+    'service_desc'          => 'الوصف',
+    'service_price'         => 'السعر ($)',
+    'service_category'      => 'فئة الخدمة',
+    'save_service'          => 'حفظ الخدمة',
+    'update_service'        => 'تحديث الخدمة',
+    'available_guests'      => 'متاح للنزلاء',
+    'description_compelling'=> 'اجعل الوصف جذاباً للنزلاء لزيادة نسبة الشراء.',
+    'icon_search_hint'      => 'ابحث عن الأيقونات في <a href="https://fontawesome.com/search?o=r&m=free" target="_blank" class="text-indigo-500">FontAwesome</a>',
+    'fa_icon_class'         => 'فئة أيقونة FontAwesome (مثال: fa-car-side)',
+    // Categories
+    'transport'             => 'المواصلات',
+    'dining'                => 'المطاعم والوجبات',
+    'wellness'              => 'الصحة والجمال',
+    'experiences'           => 'التجارب والأنشطة',
+];

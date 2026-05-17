@@ -1,0 +1,19 @@
+{
+    "name": "Luxury Resort",
+    "key": "luxury",
+    "version": "1.0.0",
+    "description": "Elegant beachfront resort aesthetic. Gold, ivory, and deep navy palette with parallax animations.",
+    "default_color": "#C9A961",
+    "preview_image": "preview.jpg",
+    "font_heading": "Playfair Display",
+    "font_body": "Inter",
+    "pages": ["home", "rooms", "room-details", "checkout", "about", "contact"],
+    "supports_rtl": true,
+    "colors": {
+        "primary": "#C9A961",
+        "secondary": "#0A0A1A",
+        "accent": "#F5F0E8",
+        "text": "#1A1A2E",
+        "muted": "#8B8B8B"
+    }
+}

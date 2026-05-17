@@ -1,0 +1,33 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('preventive_maintenances', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('hotel_id')->nullable()->constrained()->onDelete('cascade');
+            $table->string('title');
+            $table->string('description')->nullable();
+            $table->timestamp('scheduled_date');
+            $table->string('assigned_contractor')->nullable(); // e.g. "ThyssenKrupp"
+            $table->string('status')->default('pending'); // pending, completed, overdue
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('preventive_maintenances');
+    }
+};

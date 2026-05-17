@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'invoice'               => 'Invoice',
+    'invoice_no'            => 'Invoice Number',
+    'customer'              => 'Customer',
+    'description'           => 'Description',
+    'date_item'             => 'Date / Item',
+    'rate'                  => 'Rate',
+    'amount'                => 'Amount',
+    'room_night'            => 'Room Night',
+    'not_available'         => 'N/A',
+    'applied'               => 'Applied',
+    'room_booking'          => 'Room Booking',
+    'standard_room'         => 'Standard Room',
+    'service'               => 'Service',
+    'qty'                   => 'Qty',
+    'subtotal'              => 'Subtotal',
+    'tax'                   => 'Tax',
+    'total_payable'         => 'Total Payable',
+    'thanks_choosing'       => 'Thank you for choosing :hotel!',
+    'platform_invoice'      => ':platform Platform',
+    'billing_history'       => 'Billing History',
+    'manage_billing'        => 'Manage Billing & Invoices',
+    'billing_desc'          => 'View and download your past invoices and current balance.',
+    'plan_billing'          => 'Plan & Billing',
+];

@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'guest_portal'          => 'Portail client',
+    'welcome'               => 'Bienvenue',
+    'your_booking'          => 'Votre réservation',
+    'room_number'           => 'Chambre',
+    'check_in'              => 'Arrivée',
+    'check_out'             => 'Départ',
+    'request_service'       => 'Demander un service',
+    'service_type'          => 'Type de service',
+    'service_notes'         => 'Notes',
+    'submit_request'        => 'Envoyer la demande',
+    'request_sent'          => 'Votre demande a été envoyée.',
+    'checkout'              => 'Départ',
+    'confirm_checkout'      => 'Confirmer le départ',
+    'chat'                  => 'Discuter avec nous',
+    'type_message'          => 'Tapez un message...',
+    'send'                  => 'Envoyer',
+    'no_messages'           => 'Aucun message pour l\'instant. Dites bonjour !',
+    'housekeeping'          => 'Ménage',
+    'room_service'          => 'Service en chambre',
+    'maintenance'           => 'Maintenance',
+    'concierge'             => 'Conciergerie',
+    'spa'                   => 'Spa et bien-être',
+    'transport'             => 'Transport',
+    'wake_up_call'          => 'Réveil',
+];

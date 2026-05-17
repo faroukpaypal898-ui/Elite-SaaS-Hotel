@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'payment_gateways'      => 'Payment Gateways',
+    'payment_integration'   => 'Payment Gateways Integration',
+    'routing_logic'         => 'Payment Routing Logic',
+    'routing_desc'          => 'Visa, Mastercard, and Amex options are frontend toggles that allow you to show these payment methods to customers. <strong>Note:</strong> All card payments are currently processed through your <strong>Stripe</strong> integration. Ensuring Stripe is active and configured is required to enable these options.',
+    'requires_stripe'       => 'Requires Stripe Config',
+    'routing_notice'        => 'Transactions for :gateway are routed through <strong>Stripe</strong>. Configure Stripe to enable this.',
+    'environment'           => 'Environment',
+    'sandbox'               => 'Sandbox (Testing)',
+    'production'            => 'Production (Live)',
+    'save_config'           => 'Save Configuration',
+    'enter_value'           => 'Enter :label',
+    // Fields
+    'public_key'            => 'Publishable Key',
+    'secret_key'            => 'Secret Key',
+    'webhook_secret'        => 'Webhook Signing Secret',
+    'client_id'             => 'Client ID',
+    'client_secret'         => 'Client Secret',
+    'webhook_id'            => 'Webhook ID',
+    'merchant_account'      => 'Merchant Account',
+    'api_key'               => 'API Key',
+    'client_key'            => 'Client Key',
+    'application_id'        => 'Application ID',
+    'access_token'          => 'Access Token',
+    'location_id'           => 'Location ID',
+    'api_login_id'          => 'API Login ID',
+    'transaction_key'       => 'Transaction Key',
+];

@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'guest_portal'          => 'بوابة النزيل',
+    'welcome'               => 'مرحباً',
+    'your_booking'          => 'حجزك',
+    'room_number'           => 'الغرفة',
+    'check_in'              => 'تسجيل الوصول',
+    'check_out'             => 'تسجيل المغادرة',
+    'request_service'       => 'طلب خدمة',
+    'service_type'          => 'نوع الخدمة',
+    'service_notes'         => 'ملاحظات',
+    'submit_request'        => 'إرسال الطلب',
+    'request_sent'          => 'تم إرسال طلبك بنجاح.',
+    'checkout'              => 'تسجيل المغادرة',
+    'confirm_checkout'      => 'تأكيد المغادرة',
+    'chat'                  => 'تواصل معنا',
+    'type_message'          => 'اكتب رسالة...',
+    'send'                  => 'إرسال',
+    'no_messages'           => 'لا توجد رسائل بعد. قل مرحباً!',
+    'housekeeping'          => 'التنظيف',
+    'room_service'          => 'خدمة الغرفة',
+    'maintenance'           => 'الصيانة',
+    'concierge'             => 'الكونسيرج',
+    'spa'                   => 'المنتجع الصحي',
+    'transport'             => 'المواصلات',
+    'wake_up_call'          => 'إيقاظ',
+];
